@@ -5,10 +5,10 @@ This app lets me edit a simple one-table database.
 The purpose is to let me keep track of the various passwords I've used on various web sites. It has flexible search and sort features and a simple interface.
 
 ## Actual Purpose:
-I wrote this to gain more experience with the features of Java 8, (particularly Functions, lambdas, and function pointers) and to experiment with technologies I haven't tried before, such as jOOQ. I am only just now gaining experience with many of Java 8's features because every employer I've worked for since Java 8 was released has been using Java 1.6 or 1.7. (Yeah, annoying!)
+I wrote this to gain more experience with the features of Java 8, (particularly Functions, lambdas, and function pointers) and to experiment with technologies I haven't tried before, such as jOOQ. I am only just now gaining experience with many of Java 8's features because every employer I've worked for since the release of Java 8 has been using Java 1.6 or 1.7. (Yeah, annoying!)
 
 ## Platform:
-It was written to generate a Macintosh Application Bundle. It remains untested on any other Unix platform or Microsoft Windows, but the generated jar file is easy to execute and should work. It doesn't build an executable jar, because the maven task to generate one conflicted with the task to generate a Mac application bundle. 
+It was written to generate a Macintosh Application Bundle. It remains untested on any other Unix platform or Microsoft Windows, but the generated jar file is easy to build and execute and should work. It doesn't build an executable jar, because the maven task to generate one conflicted with the task to generate a Mac application bundle. 
 ### Launch on Mac:
 **Build:** `mvn clean install`
 
