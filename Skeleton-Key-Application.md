@@ -1,5 +1,5 @@
 # Skeleton Application
-This app lets me edit a simple one-table database. It's written to be cross platform, but right now it's only tested on a Macintosh. It should run on other platforms just fine. (There are instructions below on how to build and run for other platforms.)
+This app lets me edit a simple one-table database. It's written to be cross platform, but right now it's only tested on a Macintosh. It should run on other platforms just fine.
 
 ## Ostensible Purpose:
 The purpose is to let me keep track of the various passwords I've used on various web sites. It has flexible search and sort features and a simple interface.
