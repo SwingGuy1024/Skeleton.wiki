@@ -8,19 +8,19 @@ The purpose is to let me keep track of the various passwords I've used on variou
 I wrote this to gain more experience with the features of Java 8, (particularly Functions, lambdas, and function pointers) and to experiment with technologies I haven't tried before, such as jOOQ. I am only just now gaining experience with many of Java 8's features because every employer I've worked for since the release of Java 8 has been using Java 1.6 or 1.7. (Yeah, annoying!)
 
 ## Platform:
-It was written to generate a Macintosh Application Bundle. It remains untested on any other Unix platform or Microsoft Windows, but the generated jar file is easy to build and execute and should work. It doesn't build an executable jar, because the maven task to generate one conflicted with the task to generate a Mac application bundle. 
+It was written to generate a Macintosh Application Bundle. It remains untested on any other Unix platform or Microsoft Windows, but the generated jar file is easy to build and execute and should work.
 ### Launch on Mac:
 **Build:** `mvn clean install`
 
-**Launch:** Open the Mac Application Bundle at target/skeleton-0.n-SNAPSHOT
+**Launch:** Open the Mac Application Bundle at target/skeleton-0.n-SNAPSHOT/skeleton
 
 **Notes:** This uses the standard build instruction, but it only builds the Mac application bundle.
 ### Launch on Any Other Platform:
 **Build:** `mvn clean assembly:assembly`
 
-**Launch:** `java -cp target/skeleton-0.5-SNAPSHOT-jar-with-dependencies.jar com.neptunedreams.skeleton.Skeleton`
+**Launch:** `java -jar target/skeleton-0.5-SNAPSHOT-jar-with-dependencies.jar`
 
-**Notes:** The build command is non-standard, but it builds everything, including the non-Mac .jar file and the Mac application bundle.
+**Notes:** The build command is non-standard, but it builds everything, including the executable .jar file and the Mac application bundle.
 
 
 ## The Application
