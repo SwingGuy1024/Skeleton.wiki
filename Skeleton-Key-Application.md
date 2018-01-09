@@ -15,7 +15,7 @@ It was written to generate a Macintosh Application Bundle. It remains untested o
 **Launch:** Open the Mac Application Bundle at target/skeleton-0.n-SNAPSHOT/skeleton
 
 **Notes:** This uses the standard build instruction, but it only builds the Mac application bundle.
-### Launch on Any Other Platform:
+### Launch on Any Other Platform (Untested):
 **Build:** `mvn clean assembly:assembly`
 
 **Launch:** `java -jar target/skeleton-0.5-SNAPSHOT-jar-with-dependencies.jar`
