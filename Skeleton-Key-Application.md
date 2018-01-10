@@ -1,32 +1,33 @@
 # Skeleton Application
-This app lets me edit a simple one-table database. It's written to be cross platform, but right now it's only tested on a Macintosh. It should run on other platforms just fine.
+This app lets me edit a simple one-table database. It's written to be cross platform, but right now it's only tested thoroughly on a Macintosh. It has been lightly tested on Windows and should run on any other platform just fine.
 
 ## Ostensible Purpose:
 The purpose is to let me keep track of the various passwords I've used on various web sites. It has flexible search and sort features and a simple interface.
 
 ## Actual Purpose:
-I wrote this to gain more experience with the features of Java 8, (particularly Functions, lambdas, and function pointers) and to experiment with technologies I haven't tried before, such as jOOQ. I am only just now gaining experience with many of Java 8's features because every employer I've worked for since the release of Java 8 has been using Java 1.6 or 1.7. (Yeah, annoying!)
+I wrote this mainly to gain more experience with the features of Java 8, (particularly Functions, lambdas, and function pointers) and to experiment with technologies I haven't tried before, such as jOOQ. I am only just now gaining experience with many of Java 8's features because every employer I've worked for since the release of Java 8 has been using Java 1.6 or 1.7. (Yeah, annoying!)
 
 ## Platform:
-It was written to generate a Macintosh Application Bundle. It remains untested on any other Unix platform or Microsoft Windows, but the generated jar file is easy to build and execute and should work.
+It was written to generate a Macintosh Application Bundle. The Maven file can generate two different .jar files, one for packaging in a Macintosh application, and the other an executable jar for other platforms.
+
 ### Launch on Mac:
 **Build:** `mvn clean install`
 
 **Launch:** Open the Mac Application Bundle at target/skeleton-0.n-SNAPSHOT/skeleton
 
-**Notes:** This uses the standard build instruction, but it only builds the Mac application bundle.
+**Notes:** This uses the standard build command, but it only builds the Mac application bundle.
 ### Launch on Any Other Platform (Untested):
 **Build:** `mvn clean assembly:assembly`
 
 **Launch:** `java -jar target/skeleton-0.5-SNAPSHOT-jar-with-dependencies.jar`
 
-**Notes:** The build command is non-standard, but it builds everything, including the executable .jar file and the Mac application bundle.
+**Notes:** This build command is non-standard, but it builds everything, including the executable .jar file and the Mac application bundle.
 
 
 ## The Application
 
 ### Experimental Features: 
-_Most of these aren't true experiments in the sense that they're something that hasn't been tried before. But they're new to me, so I've taken the opportunity to learn how to use new tools that either didn't exist before, or that I never got an opportunity to try out._
+_Most of these aren't true experiments in the sense that they're something that hasn't been tried before. But they're new to me, so I've taken the opportunity to learn how to use new tools that either didn't exist before, or that I haven't had an opportunity to try out._
 1. **Data Binding:** I wrote a primitive data-binding framework built to use function pointers instead of property names. I'm still not sure if this is a good idea, but I wanted to try it.
 2. **jOOQ:** Using jOOQ instead of JPA to handle my database queries. jOOQ is a Java library that wraps SQL calls in java calls, and so lets you access SQL in a typesafe way directly from Java. Except for the CREATE TABLE statement, it worked great. I was able to use it the same way I would use an ORM, and it was easy to write whatever SQL wasn't covered by my DAO. But I found I couldn't let jOOQ create my tables, because it missed some important keywords, like the `collate nocase` clause used by SQLite, which makes my VARCHAR fields case insensitive for sorting. But that was easy to work around.
 3. **EventBus:** Use of Google Guava's EventBus to keep user interface components loosely coupled. (This is not a novel idea at all. But it's the first time I've had an opportunity to use Google Guava, and to apply it to a Swing Application. Past employers have rejected the use of Google Guava for reasons that weren't entirely clear to me.)
