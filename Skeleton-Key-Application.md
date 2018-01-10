@@ -47,4 +47,4 @@ Also, in the early days of Swing there were some problems with Menus and windows
 All that said, there are many good reasons for choosing a browser application over Swing. Performance isn't one of them.
 
 ### Database Info
-This application was originally written using Derby, but jOOQ had problems (since fixed) working with my table definition, so I switched to SqLite. SqLite has the added advantage of keeping everything in a single file, which makes debugging and testing easier. If that leads to a performance hit, I don't particularly care about that with this application, because the amount of data is so small that the performance is fine.
+This application was originally written using Derby, but jOOQ had problems (since fixed) working with my table definition, so I switched to SqLite. SqLite has the added advantage of keeping everything in a single file, which makes debugging and testing easier. I have no idea how Derby and SqLite compare for performance, but I don't particularly care about that with this application, because the amount of data is so small that the performance is fine.
