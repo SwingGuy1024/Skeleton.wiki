@@ -5,7 +5,7 @@ This app lets me edit a simple one-table database. It's written to be cross plat
 The purpose is to let me keep track of the various passwords I've used on various web sites. It has flexible search and sort features and a simple interface.
 
 ## Actual Purpose:
-I wrote this mainly to gain more experience with the features of Java 8, (particularly Functions, lambdas, and function pointers) and to experiment with technologies I haven't tried before, such as jOOQ. I am only just now gaining experience with many of Java 8's features because every employer I've worked for since the release of Java 8 has been using Java 1.6 or 1.7. (Yeah, annoying!)
+I wrote this mainly to gain more experience with the features of Java 8, (particularly Functions, lambdas, and function pointers) and to experiment with technologies I haven't tried before, such as jOOQ. I am only just now gaining experience with many of Java 1.8's features because every employer I've worked for since the release of Java 1.8 has been using Java 1.6 or 1.7. (Yeah, annoying!)
 
 ## Platform:
 It was written to generate a Macintosh Application Bundle. The Maven file can generate two different .jar files, one for packaging in a Macintosh application, and the other an executable jar for other platforms.
