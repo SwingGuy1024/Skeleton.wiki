@@ -11,6 +11,7 @@ I wrote this mainly to gain more experience with the features of Java 8, (partic
 It was written to generate a Macintosh Application Bundle. The Maven file can generate two different .jar files, one for packaging in a Macintosh application, and the other an executable jar for other platforms.
 
 ### Build and Launch
+This is built using Maven. Maven must run under Java 8. Running under Java 9 or later doesn't work. (I have read that a later version of JOOQ, 3.11, will fix this problem. I have not yet confirmed this.)
 #### Generating jOOQ code
 jOOQ generates model code for use with the jOOQ library. This only needs to be done once, or after changing the schema.
 ***Generate:*** `mvn jooq-codegen:generate`
@@ -46,7 +47,7 @@ When I talk about past Swing applications I've written, I often get sneers from 
 
 First, many managers look down on UI development, thinking it's easy, so they assign these tasks to beginning developers. With a good UI framework, this is usually fine. But Swing isn't a framework, it's just a toolkit, so it needs a more experienced developer. Consequently, many early Swing applications were written by inexperienced developers. They often didn't understand Swing's single-threaded model, and put long tasks, like loading data, on the event thread where it doesn't belong. I've used some of these applications and they're very annoying and slow to respond. 
 
-Second, many Swing Developers used the NetBeans framework to write their applications. I've never used it, but I have friends who have. They tell me that it lets them write clean, reliable applications very quickly, but the resulting code runs very slowly. 
+Second, many Swing Developers used the NetBeans framework to write their applications. I've never used it, but I have friends who have. In the early days of Swing, they would tell me that it lets them write clean, reliable applications very quickly, but the resulting code runs very slowly. This is no longer an issue, but it may have hurt Swing's reputation.
 
 Also, in the early days of Swing there were some problems with Menus and windows not popping up as quickly as we would like, but it was a pretty minor problem. Swing and computers have improved a lot since them. In today's world, with today's computers, Swing's performance is fine.
 
