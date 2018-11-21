@@ -10,18 +10,23 @@ I wrote this mainly to gain more experience with the features of Java 8, (partic
 ## Platform:
 It was written to generate a Macintosh Application Bundle. The Maven file can generate two different .jar files, one for packaging in a Macintosh application, and the other an executable jar for other platforms.
 
-### Launch on Mac:
-**Build:** `mvn clean install`
+### Build and Launch
+#### Generating jOOQ code
+jOOQ generates model code for use with the jOOQ library. This only needs to be done once, or after changing the schema.
+***Generate:*** `mvn jooq-codegen:generate`
+#### Build and Launch on Mac:
 
-**Launch:** Open the Mac Application Bundle at target/skeleton-0.n-SNAPSHOT/skeleton
+***Build:*** `mvn clean install`
 
-**Notes:** This uses the standard build command, but it only builds the Mac application bundle.
-### Launch on Any Other Platform:
-**Build:** `mvn clean assembly:assembly`
+***Launch:*** Open the Mac Application Bundle at target/skeleton-0.n-SNAPSHOT/skeleton
 
-**Launch:** `java -jar target/skeleton-0.5-SNAPSHOT-jar-with-dependencies.jar`
+***Notes:*** This uses the standard build command, but it only builds the Mac application bundle.
+#### Build Launch on Any Other Platform:
+***Build:*** `mvn clean assembly:assembly`
 
-**Notes:** This build command is non-standard, but it builds everything, including the executable .jar file and the Mac application bundle. The jar file has faced limited testing on other platforms. But as expected, it works exactly as it does on a Mac.
+***Launch:*** `java -jar target/skeleton-0.5-SNAPSHOT-jar-with-dependencies.jar`
+
+***Notes:*** This build command is non-standard, but it builds everything, including the executable .jar file and the Mac application bundle. The jar file has faced limited testing on other platforms. But as expected, it works exactly as it does on a Mac.
 
 
 ## The Application
