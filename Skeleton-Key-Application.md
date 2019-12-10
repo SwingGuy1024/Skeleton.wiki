@@ -5,7 +5,7 @@ This app lets me edit a simple one-table database. It's written to be cross plat
 The purpose is to let me keep track of the various passwords I've used on various web sites. It has flexible search and sort features and a simple interface.
 
 ## Actual Purpose:
-I wrote this mainly to gain more experience with the features of Java 8, (particularly Functions, lambdas, function pointers, and Streams) and to experiment with technologies I haven't tried before, such as jOOQ. I am only just now gaining experience with many of Java 1.8's features because every employer I've worked for since the release of Java 1.8 has been using Java 1.6 or 1.7. (Yeah, annoying!)
+I wrote this mainly to gain more experience with the features of Java 8, (particularly Functions, lambdas, function pointers, and Streams) and to experiment with technologies I hadn't tried before, such as jOOQ. At the time, Java 1.8 had been out for a while, but my employers were still using Java 1.6 or 1.7. So this project was my Java 1.8 training.
 
 ## Platform:
 It was written to generate a Macintosh Application Bundle. The Maven file can generate two different .jar files, one for packaging in a Macintosh application, and the other an executable jar for other platforms.
@@ -14,6 +14,7 @@ It was written to generate a Macintosh Application Bundle. The Maven file can ge
 This is built using Maven. Maven must run under Java 8. Running under Java 9 or later doesn't work. (I have read that a later version of JOOQ, 3.11, will fix this problem. I have not yet confirmed this.)
 #### Generating jOOQ code
 jOOQ generates model code for use with the jOOQ library. This only needs to be done once, or after changing the schema.
+
 ***Generate:*** `mvn jooq-codegen:generate`
 #### Build and Launch on Mac:
 
