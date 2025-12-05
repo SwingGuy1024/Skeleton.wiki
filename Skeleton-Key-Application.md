@@ -11,7 +11,7 @@ I wrote this mainly to gain more experience with the features of Java 8, (partic
 It was written to generate a Macintosh Application Bundle. The Maven file can generate two different .jar files, one for packaging in a Macintosh application, and the other an executable jar for other platforms.
 
 ### Build and Launch
-This is built using Maven. Maven must run under Java 8. Running under Java 9 or later doesn't work. (I have read that a later version of JOOQ, 3.11, will fix this problem. I have not yet confirmed this.)
+This is built using Maven. It currently uses Java 17, I use Maven 3.9.9, which can handle Java 21. (There may be earlier versions of Maven that handle Java 17, which should also work.
 #### Generating jOOQ code
 jOOQ generates model code for use with the jOOQ library. This only needs to be done once, or after changing the schema.
 
